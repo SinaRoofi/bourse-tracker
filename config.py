@@ -284,7 +284,7 @@ PERSONAL_WATCHLIST = [
     "کویر",
     "کمنگنز",
     "فنورد",
-    "دوایکس",
+    "نارنج اهرم",
     "نور",
 ]
 PERSONAL_WATCHLIST_THRESHOLD = 2.5
