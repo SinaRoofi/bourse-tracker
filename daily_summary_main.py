@@ -71,7 +71,7 @@ def should_send_summary_by_time() -> bool:
     now = datetime.now(TEHRAN_TZ)
     if now.hour < 12:
         return False
-    if now.hour == 12 and now.minute < 31:
+    if now.hour == 13 and now.minute < 01:
         return False
     return True
 
