@@ -44,7 +44,7 @@ QUEUE_GIST_ID = os.getenv("QUEUE_GIST_ID")
 # زمان‌بندی و لاگ
 # ========================================
 MARKET_START_TIME = "09:00"
-MARKET_END_TIME = "12:30"
+MARKET_END_TIME = "13:00"
 
 # روزهای کاری (0=شنبه تا 6=جمعه)
 WORKING_DAYS = [0, 1, 2, 3, 4]
