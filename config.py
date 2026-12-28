@@ -294,7 +294,7 @@ PERSONAL_WATCHLIST = [
     "نارنج اهرم",
     "نور",
 ]
-PERSONAL_WATCHLIST_THRESHOLD = 2.5
+PERSONAL_WATCHLIST_THRESHOLD = 4
 PERSONAL_WATCHLIST_SKIP_IF_BUY_QUEUE = True
 
 # فیلتر ۴ - رنج مثبت.
@@ -312,9 +312,9 @@ POL_HAGIGI_FILTER_CONFIG = {
 
 # فیلتر ۶ - تیک و ساعت.
 TICK_FILTER_CONFIG = {
-    "first_to_low_ratio": 0.99,
-    "last_to_first_ratio": 0.99,
-    "tick_diff_percent": 1.0,
+    "first_to_low_ratio": 0.98,
+    "last_to_first_ratio": 0.98,
+    "tick_diff_percent": 2.0,
 }
 
 # فیلتر ۷ - حجم مشکوک (یک روزِ جهنده): ارزش معاملات به میانگین ماهانه.
@@ -372,7 +372,7 @@ HOGHOOGHI_HAGHIGHI_STRONG_BUY_CONFIG = {
 # و نسبت به قیمت بازشدن امروز (نه دیروز).
 BULLISH_MARUBOZU_CONFIG = {
     "min_body_to_range_ratio": 0.9,
-    "min_intraday_move_percent": 1.0,
+    "min_intraday_move_percent": 1.5,
     "min_value_to_avg_monthly": 1.0,
 }
 
