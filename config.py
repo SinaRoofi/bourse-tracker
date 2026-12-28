@@ -456,7 +456,7 @@ HEAVY_SARANE_CONFIG = {
     "min_sarane_kharid": MIN_SARANE_KHARID,
     "min_symbols_to_save": 100,
     "min_symbols_ratio_vs_prev": 0.9,
-    "save_not_after": "12:45",
+    "save_not_after": "13:15",
 }
 
 # ========================================
