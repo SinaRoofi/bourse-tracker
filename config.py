@@ -325,15 +325,15 @@ SUSPICIOUS_VOLUME_CONFIG = {
 # فیلتر ۸ - نوسان‌گیری. آستانه‌های قیمتی از «دامنه‌ی نوسان» هر نماد حساب می‌شن:
 #   price_limit_percent: دامنه‌ی نوسان مجاز (± درصد) بر اساس نوع صندوق (کلید = fund_type)؛
 #       سهام و هر نوعی که اینجا نیست = "default". وقتی دامنه عوض شد فقط همین‌جا عدد رو عوض کن.
-#       (سهامی کلاسیک و سهام ۳٪، اهرمی ۶٪، انرژی و املاک ۱۰٪)
-#   touch_floor_ratio: کف روز باید به این نسبتِ دامنه رسیده باشه (۰.۹۳۳ × ۳ = ۲.۸- برای سهام)
+#       (سهامی کلاسیک و سهام ۵٪، اهرمی ۸٪، انرژی و املاک ۱۰٪)
+#   touch_floor_ratio: کف روز باید به این نسبتِ دامنه رسیده باشه (۰.۹۳۳ × ۵ = ۴.۶۷- برای سهام)
 #       و آخرین قیمت بالاتر از اون برگشته باشه.
-#   still_down_ratio: آخرین قیمت هنوز پایین‌تر از این نسبتِ دامنه (منفی) باشه (۱/۳ × ۳ = ۱- برای سهام).
+#   still_down_ratio: آخرین قیمت هنوز پایین‌تر از این نسبتِ دامنه (منفی) باشه (۱/۳ × ۵ = ۱.۶۷- برای سهام).
 SWING_TRADE_CONFIG = {
     "price_limit_percent": {
-        "default": 3.0,
-        "classic_stock": 3.0,
-        "leveraged": 6.0,
+        "default": 5.0,
+        "classic_stock": 5.0,
+        "leveraged": 8.0,
         "energy": 10.0,
         "real_state": 10.0,
     },
@@ -426,7 +426,7 @@ QUEUE_TRACKER_CONFIG = {
     "sell_collect": {
         "enabled": True,
         "min_queue_value": 5,
-        "fallback_max_change_percent": -3.0,
+        "fallback_max_change_percent": -4.8,
         "rearm_max_cycles": 4,
         "rearm_cooldown_minutes": 4,
     },
@@ -434,7 +434,7 @@ QUEUE_TRACKER_CONFIG = {
 
 # فیلتر ۱۹ - سرانه خرید سنگین. همه‌ی شرط‌ها با هم: سرانه لحظه‌ای ≥ min_ratio_to_avg × میانگین avg_window_days
 # روز قبل (امروز در میانگین نیست)، حجم نسبی ≥ min_value_to_avg_monthly، قدرت خرید > min_godrat_kharid، سرانه > min_sarane_kharid.
-# تاریخچه‌ی سرانه‌ی پایانی هر روز یک‌بار (اجرای خلاصه‌ی بازار، بعد از ۱۲:۳۱ تا save_not_after) در Gist صف‌ها
+# تاریخچه‌ی سرانه‌ی پایانی هر روز یک‌بار (اجرای خلاصه‌ی بازار، بعد از ۱۳:۰۱ تا save_not_after) در Gist صف‌ها
 # (sarane_history.json) ذخیره می‌شود و history_days روز آخر نگه‌داری می‌شود.
 # max_file_kb: سقف حجم فایل (زیر ۱ مگابایت؛ با رد شدن قدیمی‌ترین روز حذف و در کانال خبر می‌دهد).
 # weekly_days / weekly_min_days: میانگین هفتگیِ نمایش‌داده‌شده در هشدارها (کمتر از weekly_min_days روز داده = خط نمی‌آید).
